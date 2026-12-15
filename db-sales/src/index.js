@@ -8,7 +8,8 @@ const layout = (body) => `
   <!DOCTYPE html>
   <html>
     <head>
-      <title>Daily Sales Register</title>
+            <h1>Daily Sales Register</h1>
+      <p><a href="https://disbursements-kappa.vercel.app/" style="color: yellow">Cash Disbursements Journal</a></p>
       <!-- (3) the styles go here -->
             <style>
         body {
